@@ -3,7 +3,7 @@
 
 
 
-2.[Описание игры ](https://github.com/SanyaSkryabin/SashaPasha/wiki/Second)
-3.[Правила игры](https://github.com/SanyaSkryabin/SashaPasha/wiki/Third)
-4.Установка игры
-5.Описание разработки игры 
+2. [Описание игры ](https://github.com/SanyaSkryabin/SashaPasha/wiki/Second)
+3. [Правила игры](https://github.com/SanyaSkryabin/SashaPasha/wiki/Third)
+4. Установка игры
+5. Описание разработки игры 
