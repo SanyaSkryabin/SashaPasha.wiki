@@ -9,4 +9,4 @@
 
 
 
-[Назад](https://github.com/SanyaSkryabin/SashaPasha/wiki/Fifth)
+[Назад](https://github.com/SanyaSkryabin/SashaPasha/wiki/First)
